@@ -1,0 +1,53 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isAdmin() {
+      return signedIn() && (
+        request.auth.uid == 'OEPJMUIbV3UODZQhJNmzCg70qhJ2'
+        || exists(/databases/$(database)/documents/admins/$(request.auth.uid))
+      );
+    }
+    function ownKeys() {
+      return ['email', 'displayName', 'photoURL', 'lastSeen', 'updatedAt', 'nickname', 'stats'];
+    }
+
+    // Adminlar: faqat Firebase Console orqali qo'lda qo'shiladi (hujjat ID = foydalanuvchi UID).
+    match /admins/{uid} {
+      allow get: if signedIn() && request.auth.uid == uid;
+      allow list, write: if false;
+    }
+
+    match /users/{uid} {
+      allow get: if signedIn() && (request.auth.uid == uid || isAdmin());
+      allow list: if isAdmin();
+      allow create: if signedIn() && request.auth.uid == uid
+        && request.resource.data.keys().hasOnly(ownKeys().concat(['createdAt']));
+      allow update: if signedIn() && request.auth.uid == uid
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(ownKeys());
+      allow update: if isAdmin()
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['blocked', 'blockedAt']);
+      allow delete: if signedIn() && (request.auth.uid == uid || isAdmin());
+    }
+
+    // Nickname bandligi: nicknames/{kichik_harfli_nick} -> { uid }
+    match /nicknames/{nick} {
+      allow get: if signedIn();
+      allow list: if isAdmin();
+      allow create: if signedIn() && nick.matches('[a-z0-9_.]{3,20}')
+        && request.resource.data.keys().hasOnly(['uid'])
+        && request.resource.data.uid == request.auth.uid;
+      allow update: if signedIn() && resource.data.uid == request.auth.uid
+        && request.resource.data.uid == request.auth.uid;
+      allow delete: if signedIn() && (resource.data.uid == request.auth.uid || isAdmin());
+    }
+
+    // Admin panel qo'shgan testlar: foydalanuvchilar faqat e'lon qilinganlarini o'qiydi.
+    match /tests/{id} {
+      allow read: if signedIn() && (resource.data.published == true || isAdmin());
+      allow write: if isAdmin();
+    }
+
+    match /{document=**} { allow read, write: if false; }
+  }
+}
