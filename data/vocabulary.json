@@ -1,0 +1,1232 @@
+[
+  {
+    "word": "abundant",
+    "translation": "mo‘l, serob",
+    "definition": "Existing in large quantities.",
+    "example": "The region has abundant rainfall.",
+    "synonyms": [
+      "plentiful",
+      "ample"
+    ],
+    "antonyms": [
+      "scarce"
+    ]
+  },
+  {
+    "word": "ambiguous",
+    "translation": "ikki ma’noli, noaniq",
+    "definition": "Having more than one possible meaning.",
+    "example": "The instructions were ambiguous.",
+    "synonyms": [
+      "unclear",
+      "equivocal"
+    ],
+    "antonyms": [
+      "clear"
+    ]
+  },
+  {
+    "word": "concise",
+    "translation": "qisqa va lo‘nda",
+    "definition": "Giving information clearly in few words.",
+    "example": "Write a concise summary.",
+    "synonyms": [
+      "brief",
+      "succinct"
+    ],
+    "antonyms": [
+      "wordy"
+    ]
+  },
+  {
+    "word": "compelling",
+    "translation": "ishonarli, ta’sirli",
+    "definition": "Evoking interest or conviction.",
+    "example": "The report offered compelling evidence.",
+    "synonyms": [
+      "convincing",
+      "persuasive"
+    ],
+    "antonyms": [
+      "unconvincing"
+    ]
+  },
+  {
+    "word": "diminish",
+    "translation": "kamaytirmoq",
+    "definition": "To make or become smaller or less.",
+    "example": "The noise began to diminish.",
+    "synonyms": [
+      "decrease",
+      "lessen"
+    ],
+    "antonyms": [
+      "increase"
+    ]
+  },
+  {
+    "word": "infer",
+    "translation": "xulosa chiqarmoq",
+    "definition": "To reach a conclusion from evidence.",
+    "example": "Readers can infer the author's concern.",
+    "synonyms": [
+      "deduce",
+      "conclude"
+    ],
+    "antonyms": [
+      "misinterpret"
+    ]
+  },
+  {
+    "word": "adapt",
+    "translation": "moslashmoq",
+    "definition": "To adjust to new conditions.",
+    "example": "Species adapt to changing environments.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "adequate",
+    "translation": "yetarli",
+    "definition": "Enough for a particular purpose.",
+    "example": "The sample size was adequate.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "advocate",
+    "translation": "qo‘llab-quvvatlamoq",
+    "definition": "To publicly support a cause or idea.",
+    "example": "Researchers advocate careful testing.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "allocate",
+    "translation": "taqsimlamoq",
+    "definition": "To distribute resources for a purpose.",
+    "example": "The city allocated funds to parks.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "alter",
+    "translation": "o‘zgartirmoq",
+    "definition": "To change something.",
+    "example": "The treatment altered the results.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "analyze",
+    "translation": "tahlil qilmoq",
+    "definition": "To examine in detail.",
+    "example": "Students analyze the passage.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "apparent",
+    "translation": "ayon, ko‘rinib turgan",
+    "definition": "Clearly visible or understood.",
+    "example": "The pattern became apparent.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "approach",
+    "translation": "yondashuv",
+    "definition": "A way of dealing with something.",
+    "example": "The team tested a new approach.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "approximate",
+    "translation": "taxminiy",
+    "definition": "Close to the exact amount or value.",
+    "example": "The approximate distance is 5 km.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "assess",
+    "translation": "baholamoq",
+    "definition": "To evaluate or estimate.",
+    "example": "The study assessed water quality.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "assumption",
+    "translation": "taxmin",
+    "definition": "A belief accepted without proof.",
+    "example": "The argument relies on an assumption.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "attain",
+    "translation": "erishmoq",
+    "definition": "To succeed in achieving.",
+    "example": "The team attained its target.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "attribute",
+    "translation": "sabab deb bilmoq",
+    "definition": "To regard something as caused by.",
+    "example": "They attributed the change to rainfall.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "bias",
+    "translation": "biryoqlamalik",
+    "definition": "A preference that may distort judgment.",
+    "example": "The survey may contain sampling bias.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "capacity",
+    "translation": "sig‘im, imkoniyat",
+    "definition": "The maximum amount something can contain or produce.",
+    "example": "The battery has a larger capacity.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "cease",
+    "translation": "to‘xtatmoq",
+    "definition": "To bring or come to an end.",
+    "example": "The machine ceased operating.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "coherent",
+    "translation": "izchil, mantiqli",
+    "definition": "Logical and consistent.",
+    "example": "The essay presents a coherent argument.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "coincide",
+    "translation": "bir vaqtga to‘g‘ri kelmoq",
+    "definition": "To occur at the same time or correspond.",
+    "example": "The peaks coincide on the graph.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "commence",
+    "translation": "boshlamoq",
+    "definition": "To begin.",
+    "example": "Construction will commence in June.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "compensate",
+    "translation": "qoplamoq",
+    "definition": "To make up for a loss or disadvantage.",
+    "example": "Extra time may compensate for delays.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "comprise",
+    "translation": "tashkil topmoq",
+    "definition": "To consist of or include.",
+    "example": "The panel comprises five members.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "conclude",
+    "translation": "xulosa qilmoq",
+    "definition": "To reach a decision or final statement.",
+    "example": "The author concludes that more data are needed.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "conduct",
+    "translation": "o‘tkazmoq",
+    "definition": "To organize and carry out.",
+    "example": "Scientists conducted an experiment.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "confine",
+    "translation": "cheklamoq",
+    "definition": "To keep within limits.",
+    "example": "The analysis is confined to two regions.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "confirm",
+    "translation": "tasdiqlamoq",
+    "definition": "To establish that something is true.",
+    "example": "A second test confirmed the result.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "consequent",
+    "translation": "natijaviy",
+    "definition": "Following as a result.",
+    "example": "The consequent change was small.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "considerable",
+    "translation": "sezilarli",
+    "definition": "Large in size, amount, or importance.",
+    "example": "The project required considerable effort.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "consistent",
+    "translation": "izchil, barqaror",
+    "definition": "Unchanging in achievement or behavior.",
+    "example": "The second trial produced consistent results.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "constitute",
+    "translation": "tashkil etmoq",
+    "definition": "To form or make up something.",
+    "example": "These factors constitute strong evidence.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "constrain",
+    "translation": "cheklab qo‘ymoq",
+    "definition": "To limit or restrict.",
+    "example": "A small budget constrained the project.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "contemporary",
+    "translation": "zamonaviy",
+    "definition": "Belonging to the present time.",
+    "example": "Contemporary studies use digital sensors.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "controversy",
+    "translation": "bahs-munozara",
+    "definition": "Public disagreement about an issue.",
+    "example": "The proposal caused controversy.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "convey",
+    "translation": "ifodalamoq, yetkazmoq",
+    "definition": "To communicate or make known.",
+    "example": "The chart conveys a clear trend.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "correspond",
+    "translation": "mos kelmoq",
+    "definition": "To match or be equivalent.",
+    "example": "The values correspond to the table.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "crucial",
+    "translation": "juda muhim",
+    "definition": "Extremely important.",
+    "example": "Timing is crucial to the experiment.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "decline",
+    "translation": "pasaymoq",
+    "definition": "To become smaller or less.",
+    "example": "Sales began to decline.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "deduce",
+    "translation": "mantiqan xulosa chiqarmoq",
+    "definition": "To reach a conclusion from evidence.",
+    "example": "Readers deduce the author's position.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "demonstrate",
+    "translation": "ko‘rsatmoq, isbotlamoq",
+    "definition": "To show clearly by evidence or example.",
+    "example": "The results demonstrate a pattern.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "denote",
+    "translation": "bildirmoq",
+    "definition": "To indicate or represent.",
+    "example": "The symbol denotes the radius.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "derive",
+    "translation": "kelib chiqmoq",
+    "definition": "To obtain from a source or origin.",
+    "example": "The formula is derived from a theorem.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "detect",
+    "translation": "aniqlamoq",
+    "definition": "To discover or notice something.",
+    "example": "The instrument can detect tiny changes.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "deviate",
+    "translation": "chetga chiqmoq",
+    "definition": "To depart from an established course or standard.",
+    "example": "The results deviate from the prediction.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "dimension",
+    "translation": "o‘lcham",
+    "definition": "A measurable extent or aspect.",
+    "example": "Length is one dimension of the box.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "discrete",
+    "translation": "alohida, uzlukli",
+    "definition": "Individually separate and distinct.",
+    "example": "The chart displays discrete categories.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "display",
+    "translation": "namoyish qilmoq",
+    "definition": "To show or present.",
+    "example": "The graph displays the data.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "diverse",
+    "translation": "xilma-xil",
+    "definition": "Showing a great deal of variety.",
+    "example": "The region has diverse habitats.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "dominate",
+    "translation": "ustunlik qilmoq",
+    "definition": "To have a commanding influence.",
+    "example": "One factor dominates the model.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "eliminate",
+    "translation": "yo‘q qilmoq, chiqarib tashlamoq",
+    "definition": "To remove or get rid of.",
+    "example": "The test eliminates one possibility.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "emerge",
+    "translation": "paydo bo‘lmoq",
+    "definition": "To become visible or known.",
+    "example": "A pattern emerged from the data.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "emphasis",
+    "translation": "urg‘u",
+    "definition": "Special importance given to something.",
+    "example": "The author places emphasis on evidence.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "enhance",
+    "translation": "yaxshilamoq",
+    "definition": "To improve quality or value.",
+    "example": "The update enhanced performance.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "equivalent",
+    "translation": "teng qiymatli",
+    "definition": "Equal in value, function, or meaning.",
+    "example": "The two expressions are equivalent.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "establish",
+    "translation": "aniqlamoq, o‘rnatmoq",
+    "definition": "To set up or prove firmly.",
+    "example": "The study established a connection.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "estimate",
+    "translation": "taxmin qilmoq",
+    "definition": "To calculate approximately.",
+    "example": "Estimate the answer before solving.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "evaluate",
+    "translation": "baholamoq",
+    "definition": "To judge the value or quality.",
+    "example": "The report evaluates three methods.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "evident",
+    "translation": "yaqqol",
+    "definition": "Clear to see or understand.",
+    "example": "The difference is evident.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "exclude",
+    "translation": "istisno qilmoq",
+    "definition": "To leave out or prevent from inclusion.",
+    "example": "The sample excludes incomplete records.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "expand",
+    "translation": "kengaymoq",
+    "definition": "To become or make larger.",
+    "example": "The business plans to expand.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "explicit",
+    "translation": "aniq ifodalangan",
+    "definition": "Stated clearly and directly.",
+    "example": "The instructions are explicit.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "expose",
+    "translation": "oshkor qilmoq",
+    "definition": "To reveal or make visible.",
+    "example": "The analysis exposed a weakness.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "factor",
+    "translation": "omil",
+    "definition": "An element that contributes to a result.",
+    "example": "Temperature is an important factor.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "fluctuate",
+    "translation": "o‘zgarib turmoq",
+    "definition": "To rise and fall irregularly.",
+    "example": "Prices fluctuate throughout the year.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "formulate",
+    "translation": "shakllantirmoq",
+    "definition": "To create or express systematically.",
+    "example": "The team formulated a hypothesis.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "frequent",
+    "translation": "tez-tez sodir bo‘ladigan",
+    "definition": "Happening often.",
+    "example": "Frequent practice builds accuracy.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "function",
+    "translation": "vazifa, ishlamoq",
+    "definition": "The purpose or activity of something.",
+    "example": "The function maps inputs to outputs.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "fundamental",
+    "translation": "asosiy, tub",
+    "definition": "Forming a necessary base or core.",
+    "example": "Trust is fundamental to collaboration.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "generate",
+    "translation": "hosil qilmoq",
+    "definition": "To produce or create.",
+    "example": "The model generates predictions.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "hypothesis",
+    "translation": "ilmiy taxmin",
+    "definition": "A proposed explanation that can be tested.",
+    "example": "The experiment tests the hypothesis.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "illustrate",
+    "translation": "misol bilan ko‘rsatmoq",
+    "definition": "To explain by giving an example.",
+    "example": "The chart illustrates the trend.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "impact",
+    "translation": "ta’sir",
+    "definition": "A strong effect or influence.",
+    "example": "The policy had a measurable impact.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "implement",
+    "translation": "amalga oshirmoq",
+    "definition": "To put a plan into effect.",
+    "example": "The school implemented a new schedule.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "imply",
+    "translation": "nazarda tutmoq",
+    "definition": "To suggest without stating directly.",
+    "example": "The wording may imply uncertainty.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "incentive",
+    "translation": "rag‘bat",
+    "definition": "Something that motivates action.",
+    "example": "The grant provides an incentive.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "incorporate",
+    "translation": "o‘z ichiga olmoq",
+    "definition": "To include as part of a whole.",
+    "example": "The revision incorporates new evidence.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "indicate",
+    "translation": "ko‘rsatmoq",
+    "definition": "To point out or serve as a sign.",
+    "example": "The data indicate steady growth.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "inevitable",
+    "translation": "muqarrar",
+    "definition": "Certain to happen.",
+    "example": "Some variation is inevitable.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "initial",
+    "translation": "dastlabki",
+    "definition": "Existing at the beginning.",
+    "example": "The initial estimate was low.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "interpret",
+    "translation": "talqin qilmoq",
+    "definition": "To explain the meaning of.",
+    "example": "Interpret the slope in context.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "investigate",
+    "translation": "tekshirmoq",
+    "definition": "To examine systematically.",
+    "example": "The team investigated the cause.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "justify",
+    "translation": "asoslab bermoq",
+    "definition": "To show or prove to be reasonable.",
+    "example": "The evidence justifies the conclusion.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "maintain",
+    "translation": "saqlab turmoq",
+    "definition": "To keep in a particular state.",
+    "example": "The device maintains a constant temperature.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "method",
+    "translation": "usul",
+    "definition": "A particular procedure for doing something.",
+    "example": "The method reduces measurement error.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "modify",
+    "translation": "o‘zgartirmoq",
+    "definition": "To make partial changes.",
+    "example": "The design was modified.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "obtain",
+    "translation": "qo‘lga kiritmoq",
+    "definition": "To get or acquire.",
+    "example": "Researchers obtained reliable measurements.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "occur",
+    "translation": "sodir bo‘lmoq",
+    "definition": "To happen or take place.",
+    "example": "The reaction occurs at high temperatures.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "parameter",
+    "translation": "parametr",
+    "definition": "A measurable factor defining a system.",
+    "example": "Change one parameter at a time.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "perceive",
+    "translation": "idrok etmoq",
+    "definition": "To become aware of through the senses or mind.",
+    "example": "Readers may perceive a shift in tone.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "persist",
+    "translation": "davom etmoq",
+    "definition": "To continue firmly or stubbornly.",
+    "example": "The pattern persisted over time.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "potential",
+    "translation": "salohiyat, ehtimoliy",
+    "definition": "Having the possibility to develop or happen.",
+    "example": "The material has potential applications.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "precise",
+    "translation": "aniq",
+    "definition": "Exact and accurate.",
+    "example": "Use precise measurements.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "predict",
+    "translation": "bashorat qilmoq",
+    "definition": "To say what will happen in the future.",
+    "example": "The model predicts demand.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "predominant",
+    "translation": "ustun, asosiy",
+    "definition": "Present as the strongest or most common.",
+    "example": "The predominant trend is upward.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "principle",
+    "translation": "tamoyil",
+    "definition": "A basic rule or belief.",
+    "example": "The principle applies to all cases.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "proportion",
+    "translation": "nisbat, ulush",
+    "definition": "A part considered in relation to a whole.",
+    "example": "A large proportion responded.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "reluctant",
+    "translation": "istaksiz",
+    "definition": "Unwilling or hesitant.",
+    "example": "The author is reluctant to generalize.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "relevant",
+    "translation": "aloqador, tegishli",
+    "definition": "Closely connected to the matter.",
+    "example": "Include only relevant evidence.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "require",
+    "translation": "talab qilmoq",
+    "definition": "To need something.",
+    "example": "The task requires careful reading.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "retain",
+    "translation": "saqlab qolmoq",
+    "definition": "To continue to have or keep.",
+    "example": "The material retains heat.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "significant",
+    "translation": "muhim, sezilarli",
+    "definition": "Important or large enough to matter.",
+    "example": "The study found a significant difference.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "similar",
+    "translation": "o‘xshash",
+    "definition": "Resembling something.",
+    "example": "The two patterns are similar.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "source",
+    "translation": "manba",
+    "definition": "A place, person, or thing from which something comes.",
+    "example": "The passage cites its source.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "specify",
+    "translation": "aniq belgilamoq",
+    "definition": "To state clearly and precisely.",
+    "example": "The question specifies the units.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "sufficient",
+    "translation": "yetarli",
+    "definition": "Enough for a particular purpose.",
+    "example": "The evidence is sufficient.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "subsequent",
+    "translation": "keyingi",
+    "definition": "Coming after something in time.",
+    "example": "Subsequent trials confirmed the result.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "substantial",
+    "translation": "katta, salmoqli",
+    "definition": "Large in amount or importance.",
+    "example": "The change was substantial.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "substitute",
+    "translation": "almashtirmoq",
+    "definition": "To use in place of another.",
+    "example": "Substitute the value into the equation.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "sustain",
+    "translation": "saqlab turmoq",
+    "definition": "To keep something going over time.",
+    "example": "The system sustains steady output.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "tendency",
+    "translation": "moyillik",
+    "definition": "A general direction or inclination.",
+    "example": "The data show a tendency to rise.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "transfer",
+    "translation": "ko‘chirmoq, o‘tkazmoq",
+    "definition": "To move from one place or person to another.",
+    "example": "Heat transfers between objects.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "transform",
+    "translation": "o‘zgartirmoq",
+    "definition": "To change greatly in form or appearance.",
+    "example": "The process transforms the raw material.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "undergo",
+    "translation": "boshdan kechirmoq",
+    "definition": "To experience or be subjected to.",
+    "example": "The sample underwent testing.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "valid",
+    "translation": "asosli, haqiqiy",
+    "definition": "Well-founded or logically sound.",
+    "example": "The conclusion is valid.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "vary",
+    "translation": "farq qilmoq",
+    "definition": "To differ or change.",
+    "example": "Results vary by region.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "verify",
+    "translation": "tekshirmoq, tasdiqlamoq",
+    "definition": "To check that something is true or accurate.",
+    "example": "Verify the solution by substitution.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "whereas",
+    "translation": "holbuki",
+    "definition": "In contrast or comparison with the fact that.",
+    "example": "One group improved, whereas the other did not.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "acquire",
+    "translation": "egallamoq",
+    "definition": "To gain or obtain something.",
+    "example": "Students acquire new skills through practice.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "adjacent",
+    "translation": "yondosh",
+    "definition": "Next to or adjoining something.",
+    "example": "The library is adjacent to the science building.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "compile",
+    "translation": "to‘plamoq",
+    "definition": "To collect information into one work.",
+    "example": "The editor compiled the research findings.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "concentrate",
+    "translation": "diqqatni jamlamoq",
+    "definition": "To focus attention or effort.",
+    "example": "Participants concentrated on the task.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "contradict",
+    "translation": "zid kelmoq",
+    "definition": "To state the opposite of a claim.",
+    "example": "The new evidence contradicts the prediction.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "devote",
+    "translation": "bag‘ishlamoq",
+    "definition": "To give time or effort to something.",
+    "example": "She devoted years to the research.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "distinct",
+    "translation": "alohida, farqli",
+    "definition": "Clearly different or separate.",
+    "example": "The two studies examine distinct questions.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "elaborate",
+    "translation": "batafsil tushuntirmoq",
+    "definition": "To explain or develop in greater detail.",
+    "example": "The author elaborates on the central claim.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "emphasize",
+    "translation": "ta’kidlamoq",
+    "definition": "To give special importance to something.",
+    "example": "The passage emphasizes the need for caution.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "ensure",
+    "translation": "ta’minlamoq",
+    "definition": "To make certain that something happens.",
+    "example": "Careful planning helps ensure accuracy.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "exceed",
+    "translation": "oshib ketmoq",
+    "definition": "To be greater than a limit or amount.",
+    "example": "Demand may exceed the available supply.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "exploit",
+    "translation": "foydalanmoq",
+    "definition": "To make use of a resource or opportunity.",
+    "example": "The species can exploit several food sources.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "facilitate",
+    "translation": "osonlashtirmoq",
+    "definition": "To make an action or process easier.",
+    "example": "Clear diagrams facilitate understanding.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "inhibit",
+    "translation": "to‘sqinlik qilmoq",
+    "definition": "To slow down or prevent an action.",
+    "example": "Low temperatures inhibit growth.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "innovative",
+    "translation": "yangicha, innovatsion",
+    "definition": "Introducing new ideas or methods.",
+    "example": "The company developed an innovative design.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "notion",
+    "translation": "tushuncha, fikr",
+    "definition": "An idea or belief about something.",
+    "example": "The passage challenges this common notion.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "omit",
+    "translation": "tushirib qoldirmoq",
+    "definition": "To leave something out.",
+    "example": "The summary should not omit key evidence.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "outcome",
+    "translation": "natija",
+    "definition": "The final result of an action or process.",
+    "example": "The outcome depended on several factors.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "overall",
+    "translation": "umumiy",
+    "definition": "Considering everything.",
+    "example": "Overall, the evidence supports the claim.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "precede",
+    "translation": "oldin kelmoq",
+    "definition": "To happen or come before something.",
+    "example": "A brief introduction precedes the main argument.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "primary",
+    "translation": "asosiy, birlamchi",
+    "definition": "Most important or first in order.",
+    "example": "The primary goal is to reduce waste.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "promote",
+    "translation": "rivojlantirmoq",
+    "definition": "To encourage or support progress.",
+    "example": "The policy aims to promote public health.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "reveal",
+    "translation": "oshkor qilmoq",
+    "definition": "To make something known or visible.",
+    "example": "The results reveal an unexpected pattern.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "specific",
+    "translation": "muayyan, aniq",
+    "definition": "Clearly defined or identified.",
+    "example": "The question asks for a specific detail.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "strategy",
+    "translation": "strategiya, usul",
+    "definition": "A plan designed to achieve a goal.",
+    "example": "The students developed a reading strategy.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "trend",
+    "translation": "tendensiya",
+    "definition": "A general direction of change.",
+    "example": "The graph shows an upward trend.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "widespread",
+    "translation": "keng tarqalgan",
+    "definition": "Existing or happening over a large area.",
+    "example": "The practice became widespread.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "withstand",
+    "translation": "bardosh bermoq",
+    "definition": "To resist damage or pressure.",
+    "example": "The structure can withstand strong winds.",
+    "synonyms": [],
+    "antonyms": []
+  },
+  {
+    "word": "yield",
+    "translation": "bermoq, hosil qilmoq",
+    "definition": "To produce or provide a result.",
+    "example": "The experiment yielded useful data.",
+    "synonyms": [],
+    "antonyms": []
+  }
+]

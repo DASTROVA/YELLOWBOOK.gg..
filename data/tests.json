@@ -1,0 +1,73 @@
+[
+ {
+  "id": "demo-1",
+  "title": "Namuna test (format tekshiruvi)",
+  "section": "full",
+  "minutes": 10,
+  "demo": true,
+  "questions": [
+   {
+    "section": "math",
+    "type": "mcq",
+    "topic": "Linear equations",
+    "question": "If 3x + 5 = 20, what is the value of x?",
+    "options": [
+     "3",
+     "5",
+     "7",
+     "15"
+    ],
+    "answer": "B"
+   },
+   {
+    "section": "math",
+    "type": "spr",
+    "topic": "Fractions",
+    "question": "What is the value of 1/2 + 1/4? (Enter as a decimal or fraction.)",
+    "answer": [
+     "0.75",
+     "3/4"
+    ]
+   },
+   {
+    "section": "math",
+    "type": "mcq",
+    "topic": "Percentages",
+    "question": "What is 20% of 150?",
+    "options": [
+     "20",
+     "30",
+     "40",
+     "50"
+    ],
+    "answer": "B"
+   },
+   {
+    "section": "ebrw",
+    "type": "mcq",
+    "topic": "Grammar",
+    "question": "The committee ______ its decision yesterday. Which choice completes the text so that it conforms to Standard English?",
+    "options": [
+     "announce",
+     "announces",
+     "announced",
+     "have announced"
+    ],
+    "answer": "C"
+   },
+   {
+    "section": "ebrw",
+    "type": "mcq",
+    "topic": "Vocabulary",
+    "question": "The scientist explained the idea so clearly that even beginners understood it. In this context, the word lucid most nearly means",
+    "options": [
+     "confusing",
+     "clear",
+     "lengthy",
+     "secret"
+    ],
+    "answer": "B"
+   }
+  ]
+ }
+]
